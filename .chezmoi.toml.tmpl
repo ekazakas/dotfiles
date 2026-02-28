@@ -1,0 +1,8 @@
+{{- $profile := promptStringOnce . "profile" "Machine profile (work/home)" -}}
+{{- $mise := promptBoolOnce . "mise" "Install mise?" -}}
+{{- $chef := promptBoolOnce . "chef" "Install chef?" -}}
+
+[data]
+    profile = {{ $profile | quote }}
+    mise = {{ $mise }}
+    chef = {{ $chef }}
