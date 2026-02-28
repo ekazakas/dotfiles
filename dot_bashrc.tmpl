@@ -23,17 +23,3 @@ if [ -d ~/.bashrc.d ]; then
     done
 fi
 unset rc
-
-# Setup GPG
-export GPG_TTY=$(tty)
-
-{{- if .mise }}
-# Mise activation
-eval "$(~/.local/bin/mise activate bash)"
-{{- end }}
-
-{{- if .chef }}
-# Chef credentials
-export CHEF_USER="ekazakas"
-export CHEF_REPO_PATH="git/vinted/chef"
-{{- end }}

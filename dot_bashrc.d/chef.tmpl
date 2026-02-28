@@ -1,0 +1,5 @@
+{{- if .chef }}
+# Chef credentials
+export CHEF_USER="{{ .chezmoi.username }}"
+export CHEF_REPO_PATH="git/vinted/chef"
+{{- end }}
