@@ -1,8 +1,12 @@
 {{- $profile := promptStringOnce . "profile" "Machine profile (work/home)" -}}
-{{- $mise := promptBoolOnce . "mise" "Install mise?" -}}
-{{- $chef := promptBoolOnce . "chef" "Install chef?" -}}
+{{- $mise := promptBoolOnce . "mise" "Setup mise?" -}}
+{{- $chef := promptBoolOnce . "chef" "Setup chef?" -}}
+{{- $aws := promptBoolOnce . "aws" "Setup aws-cli?" -}}
+{{- $kube := promptBoolOnce . "kube" "Setup kubectl?" -}}
 
 [data]
     profile = {{ $profile | quote }}
     mise = {{ $mise }}
     chef = {{ $chef }}
+    aws = {{ $aws }}
+    kube = {{ $kube }}
